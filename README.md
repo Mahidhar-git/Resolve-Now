@@ -1,41 +1,64 @@
-# complaint-registry
-# ComplaintCare - Online Complaint Registration & Management System
+# Resolve-Now – Online Complaint Registration & Management System
 
-## Project Overview
-ComplaintCare is a web application that allows users to register complaints, track their status, and provides admin/agent dashboards for managing complaints efficiently.
+## 📌 Project Overview
+Resolve-Now is a web-based platform designed to help users register complaints, track their progress, and enable admins/agents to manage and resolve complaints efficiently.
 
-## Features
-- User registration & login
-- Submit complaints with details
-- Track complaint status
-- Admin/Agent dashboards for complaint management
-- Responsive UI using React.js
-- Backend API powered by Node.js and Express.js
-- Data storage using MongoDB
+This system provides an intuitive interface for users and a powerful dashboard for administrators to handle and monitor complaint workflows.
 
-## Tech Stack
-- **Frontend:** React.js, Bootstrap, MDB UI Kit
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Version Control:** Git & GitHub
+---
 
-## Setup Instructions
+## 🚀 Features
+### 👤 User Features
+- User Registration & Login
+- Submit complaints with all required details
+- Track the status of submitted complaints
 
-### Prerequisites
-- Node.js & npm installed
-- MongoDB installed and running
+### 🛠 Admin/Agent Features
+- View all complaints
+- Update complaint status
+- Manage user requests efficiently
 
-### Installation
-```bash
-# Clone the repository
-git clone https://github.com/Mahidhar-git/complaint-registery.git
+### 💻 System Features
+- Responsive UI using React.js & Bootstrap
+- Secure backend built with Node.js & Express.js
+- MongoDB database for storing complaint data
 
-# Frontend
-cd complaint-registery/frontend
-npm install
-npm start
+---
 
-# Backend
-cd ../backend
-npm install
-npm start
+## 🧰 Tech Stack
+
+| Layer | Technologies |
+|------|--------------|
+| **Frontend** | React.js, Bootstrap, MDB UI Kit |
+| **Backend** | Node.js, Express.js |
+| **Database** | MongoDB |
+| **Version Control** | Git & GitHub |
+
+---
+
+## 📂 Folder Structure
+Resolve-Now/
+│── PROJECT_CODE/
+│── PROJECT_DOCS/
+│── PROJECT_VIDEOS/
+│── README.md
+
+
+---
+
+## 🎥 Demo Video
+🔗 **Project Demo:**  
+https://drive.google.com/file/d/1QLay3XW4TIPoJibuDHhmqOphWN8HsDdg/view?usp=sharing
+
+---
+
+## 📘 Project Status
+- Code implemented successfully  
+- Documentation added  
+- Video demonstration included  
+
+---
+
+## 📄 License
+This project is created for academic/project submission purposes.
+
